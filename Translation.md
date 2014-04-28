@@ -1,6 +1,6 @@
 ### Welcome to Impeller crowdsourced translation wiki
 
-If you speak another language, and you would like to contribute to the project, visit  https://www.transifex.com/projects/p/impeller/ and click the “request language” button to add your language, if it isn't on the list yet. The translation team is open, anyone can join or leave at any time.
+If you speak another language, and you would like to contribute to the project, please visit  https://www.transifex.com/projects/p/impeller/ and click the “request language” button to add your language, if it isn't on the list yet. The translation team is open, anyone can join or leave at any time.
 
 ### Special instructions
 
